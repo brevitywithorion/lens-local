@@ -1,0 +1,45 @@
+{
+  "generator": "scripts/generate_sample_photos.py",
+  "photos": [
+    {
+      "file": "sunset_ocean.png",
+      "description": "Orange sunset over a blue ocean",
+      "synthetic": true
+    },
+    {
+      "file": "yellow_school_bus.png",
+      "description": "Yellow school bus on a road",
+      "synthetic": true
+    },
+    {
+      "file": "paper_receipt.png",
+      "description": "White paper receipt on a wooden desk",
+      "synthetic": true
+    },
+    {
+      "file": "green_forest_trail.png",
+      "description": "Dirt trail through a green forest",
+      "synthetic": true
+    },
+    {
+      "file": "red_brick_house.png",
+      "description": "Red brick house with a dark roof",
+      "synthetic": true
+    },
+    {
+      "file": "night_city_skyline.png",
+      "description": "City skyline lit up at night",
+      "synthetic": true
+    },
+    {
+      "file": "blue_coffee_mug.png",
+      "description": "Blue coffee mug on a table",
+      "synthetic": true
+    },
+    {
+      "file": "snowy_mountain_peak.png",
+      "description": "Snowy mountain peak under a pale sky",
+      "synthetic": true
+    }
+  ]
+}

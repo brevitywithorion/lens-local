@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.env
+*.db
+.lens-local/
+venv/
+*.db-journal
+*.sqlite
+.env.*
+!.env.example
+BRIEF.md
+tokens.json
