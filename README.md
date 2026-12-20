@@ -1,5 +1,7 @@
 # lens-local
 
+**Live demo:** [lens-local-production.up.railway.app](https://lens-local-production.up.railway.app/) (read-only showcase gallery with real CLIP search).
+
 A simple, 100% local natural-language photo search engine. Describe what is in a photo in plain English, like "sunset over the ocean" or "yellow school bus", and lens-local ranks the best matches from your photo libraries. It is built on [sentence-transformers](https://sbert.net/) CLIP embeddings and runs entirely on your own computer.
 
 ## Local-first privacy guarantee
